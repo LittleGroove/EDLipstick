@@ -1,0 +1,22 @@
+ED Lipstick © 2026 UnknownProphet-oss and LittleGroove. All rights reserved.
+
+You may download ED Lipstick from its GitHub releases page and use it. Copying, changing, sharing or selling the
+program, or any part of it, needs the owners' permission.
+
+Third-party software: ED Lipstick is built with open-source software. Each piece belongs to its authors and comes
+under its own licence. The full list, with every licence's text, is in the program (Settings › About › Third-party
+licences) and attached to each release on GitHub (THIRD-PARTY-NOTICES.txt).
+
+With thanks (not required, given anyway):
+- Frontier Developments, for Elite Dangerous and the journal files it writes, which ED Lipstick reads.
+- EDCD, for the FDevIDs lists of ships, modules and commodities.
+- EDMC-BioScan, for its exobiology species data.
+- Spansh, Ardent Insight and Raven Colonial, for their searches, prices and construction projects.
+- Microsoft, for the Edge online voices and Windows' own voices.
+- Kokoro (hexgrad), and the speech services ED Lipstick can use: OpenAI, Mistral and Google AI Studio.
+- EDCoPilot, whose saved bookmarks ED Lipstick can read.
+- egui and eframe (Emil Ernerfeldt and contributors), and the Rust project.
+
+Trademarks: Elite Dangerous and Frontier are trademarks of Frontier Developments plc. ED Lipstick is made by
+players: it isn't made, endorsed or supported by Frontier Developments. Microsoft, Windows and Microsoft Edge are
+trademarks of Microsoft Corporation. Other names belong to their owners.
