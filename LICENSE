@@ -11,6 +11,8 @@ With thanks (not required, given anyway):
 - Frontier Developments, for Elite Dangerous and the journal files it writes, which ED Lipstick reads.
 - EDCD, for the FDevIDs lists of ships, modules and commodities.
 - EDMC-BioScan, for its exobiology species data.
+- EDEngineer, for the material grades and engineering blueprints (MIT; its notice is with the third-party licences).
+- EDDI (EDCD), for the landing pad positions (Apache 2.0; its notice is with the third-party licences).
 - Spansh, Ardent Insight and Raven Colonial, for their searches, prices and construction projects.
 - Microsoft, for the Edge online voices and Windows' own voices.
 - Kokoro (hexgrad), and the speech services ED Lipstick can use: OpenAI, Mistral and Google AI Studio.
