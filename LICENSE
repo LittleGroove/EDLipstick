@@ -9,11 +9,14 @@ licences) and attached to each release on GitHub (THIRD-PARTY-NOTICES.txt).
 
 With thanks (not required, given anyway):
 - Frontier Developments, for Elite Dangerous and the journal files it writes, which ED Lipstick reads.
-- EDCD, for the FDevIDs lists of ships, modules and commodities.
+- EDCD, for the FDevIDs lists of ships, modules and commodities, the BGS tick, and EDDN, where players share what
+  they find.
 - EDMC-BioScan, for its exobiology species data.
 - EDEngineer, for the material grades and engineering blueprints (MIT; its notice is with the third-party licences).
 - EDDI (EDCD), for the landing pad positions (Apache 2.0; its notice is with the third-party licences).
 - Spansh, Ardent Insight and Raven Colonial, for their searches, prices and construction projects.
+- EDAstro and CMDR Orvidius, for the Galactic Exploration Catalog's places of interest (CC BY-NC-SA 3.0; downloaded
+  by the program only when switched on).
 - Microsoft, for the Edge online voices and Windows' own voices.
 - Kokoro (hexgrad), and the speech services ED Lipstick can use: OpenAI, Mistral and Google AI Studio.
 - EDCoPilot, whose saved bookmarks ED Lipstick can read.
