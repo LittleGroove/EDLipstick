@@ -45,5 +45,9 @@ Windows Settings › Apps › ED Lipstick › Uninstall. It asks whether to dele
 All rights reserved: see [LICENSE](LICENSE). The licences of the open-source software ED Lipstick is built with are in
 the program (Settings › About) and attached to each release.
 
-Elite Dangerous is a trademark of Frontier Developments plc. ED Lipstick is made by players: it isn't made, endorsed or
-supported by Frontier Developments.
+ED Lipstick was created using assets and imagery from Elite Dangerous, with the permission of Frontier Developments
+plc, for non-commercial purposes. It is not endorsed by nor reflects the views or opinions of Frontier Developments.
+The Elite Dangerous game data it uses remains the property of Frontier Developments plc, and is used as Frontier's
+[Elite Dangerous Media Usage Rules](https://forums.frontier.co.uk/threads/elite-dangerous-media-usage-rules.510879/)
+allow. Elite Dangerous is a trademark of Frontier Developments plc. ED Lipstick is made by players: it isn't made,
+endorsed or supported by Frontier Developments.
