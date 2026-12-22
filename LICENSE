@@ -19,6 +19,8 @@ With thanks (not required, given anyway):
 - EDCD, for the FDevIDs lists of ships, modules and commodities, the BGS tick, and EDDN, where players share what
   they find.
 - EDMC-BioScan, for its exobiology species data.
+- EDSY (taleden), for the ship planner's numbers: the game's data, which is Frontier's, downloaded from EDSY's
+  GitHub repository and read as data, never shipped with the program.
 - EDEngineer, for the material grades and engineering blueprints (MIT; its notice is with the third-party licences).
 - EDDI (EDCD), for the landing pad positions (Apache 2.0; its notice is with the third-party licences), and with
   EDDiscovery, for the engineers' systems and bases, checked against each other and Spansh.
