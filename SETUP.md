@@ -161,8 +161,9 @@ The **LLM Skills** card is a second list for the lookups (questions answered fro
 on a cheaper model. Leave it empty to start: the main LLM does them itself. You need an entry here for
 [web search](#web-search-optional-paid), and for **memories from conversations** (Lore, on by default: about once
 every 6 exchanges it reads the conversation and keeps what's worth remembering, a call to this entry; untick
-"Memories from conversations" in Talking to it to stop them). The entries and keys work exactly as in the Main LLM
-card.
+**Memories from conversations** under **Lore** in the **Skills** card to stop them). The entries and keys work exactly
+as in the Main LLM card. Each entry needs its own key, even for the same service as the main LLM: the entry says
+"Needs an API key" until it has one, and the AI tells you when a search fails for want of it.
 
 ### Speech to text: every choice
 
@@ -190,7 +191,7 @@ A speech-to-text server on your own PC or home network keeps it at home.
 For questions the game's own data can't answer (a patch date, a community goal's news), the AI can search the web.
 
 1. Add a **Claude** or **Gemini** entry to the **LLM Skills** card (OpenAI-compatible services can't search here).
-2. Settings › LLM › Talking to it › **Web search**: tick **Search the web for what the game's data can't answer**.
+2. Settings › LLM › **Skills** card: tick **Web search**.
 
 Each search bills your key:
 
@@ -364,7 +365,11 @@ install a small bridge into it, so ED Lipstick can ask it to plot a route.
 - **"a key is only sent over https, or to this PC or the home network":** the address is plain `http://` to somewhere
   outside your home. Use its `https://` address.
 - **"The address changed, so ... key was removed":** paste the key again for the new address.
+- **"no API key saved for it" or "Needs an API key":** that entry has no key. Each entry needs its own, LLM Skills
+  entries too.
 - **A 401 or 403 error:** the key is wrong, or it's for another service. A brand-new Google key can take a minute.
+- **A reply stops after two sentences:** that's the default. Settings › LLM › Talking to it › **Spoken replies** sets
+  how many are spoken; 0 says the whole reply. The written reply is always whole.
 - **A 429 error:** a limit was reached (often a free tier's daily limit). Wait, add billing, or add a second entry
   as a fallback.
 - **A server at home doesn't answer:** check it's running, that it listens on the network (not only on itself), that
