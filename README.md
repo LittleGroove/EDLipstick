@@ -10,6 +10,9 @@ docking, mining and exobiology, NPC chat in each sender's own voice, and crew ch
 
 This page holds the releases. The source is private for now.
 
+**Setting up the extras** (the AI you talk to, other voices, translation): see [SETUP.md](SETUP.md). ED Lipstick
+includes none of them: each is a service you sign up for, or run yourself, with your own key.
+
 ## Install
 
 1. Download `EDLipstick.exe` from the [latest release](../../releases/latest).
